@@ -1,0 +1,15 @@
+# Signing keystores, Firebase private config & local machine SDK path
+*.jks
+*.keystore
+local.properties
+app/google-services.json
+# Build & IDE artifacts
+.kotlin/
+.gradle/
+build/
+app/build/
+.idea/
+*.apk
+*.aab
+*.log
+.DS_Store

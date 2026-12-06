@@ -1,0 +1,12 @@
+{
+  "name": "aurarelay-functions",
+  "description": "Cloud Function trigger to send high-priority FCM data notifications for AuraRelay",
+  "engines": {
+    "node": "20"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.0.2",
+    "firebase-functions": "^6.1.0"
+  }
+}

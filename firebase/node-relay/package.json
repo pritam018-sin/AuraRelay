@@ -1,0 +1,12 @@
+{
+  "name": "aurarelay-node-worker",
+  "version": "1.0.0",
+  "description": "Free-tier Spark-compatible Node.js FCM relay + 10m OTP sweeper for AuraRelay",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.2"
+  }
+}

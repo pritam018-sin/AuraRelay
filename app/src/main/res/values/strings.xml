@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AuraRelay</string>
+    <string name="channel_service_name">Relay Background Service</string>
+    <string name="channel_service_desc">Keeps AuraRelay armed to capture target SIM OTPs reliably.</string>
+    <string name="channel_otp_name">Encrypted OTP Alerts</string>
+    <string name="channel_otp_desc">High-priority instant alerts for decrypted OTPs.</string>
+</resources>

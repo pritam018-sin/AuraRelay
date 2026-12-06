@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="195" y1="142" x2="745" y2="885" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="arcInnerGrad" x1="611" y1="252" x2="728" y2="463" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="arcOuterGrad" x1="622" y1="150" x2="821" y2="508" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Open Split-Shield Bracket (Transparent Canvas) -->
+  <path d="M 575 165 C 535 148, 495 142, 470 142 C 385 142, 265 195, 225 245 C 195 282, 195 360, 195 480 C 195 675, 325 815, 475 885 C 610 825, 715 725, 745 595"
+        stroke="url(#shieldGrad)" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Twin Relay Pulse Arcs -->
+  <path d="M 611 252 A 200 200 0 0 1 728 463"
+        stroke="url(#arcInnerGrad)" stroke-width="36" stroke-linecap="round"/>
+  <path d="M 622 150 A 300 300 0 0 1 821 508"
+        stroke="url(#arcOuterGrad)" stroke-width="36" stroke-linecap="round"/>
+
+  <!-- 6-Digit OTP Matrix Core -->
+  <circle cx="362" cy="450" r="33" fill="#94A3B8"/>
+  <circle cx="472" cy="450" r="33" fill="#0EA5E9"/>
+  <circle cx="582" cy="450" r="33" fill="#00E5FF"/>
+  <circle cx="362" cy="568" r="33" fill="#94A3B8"/>
+  <circle cx="472" cy="568" r="33" fill="#10B981"/>
+  <circle cx="582" cy="568" r="33" fill="#10B981"/>
+</svg>

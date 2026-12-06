@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow authenticated user root marker doc for relay discovery
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Encrypted OTP envelopes (10m auto-expire enforced at read boundary)
+    match /users/{userId}/otps/{otpId} {
+      allow create, update, delete: if request.auth != null && request.auth.uid == userId;
+      allow read: if request.auth != null
+        && request.auth.uid == userId
+        && resource.data.expireAt > request.time;
+    }
+
+    // Live device telemetry (online, relayArmed, fcmReady, keyFingerprint)
+    match /users/{userId}/devices/{deviceId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Real Main -> Spare Ping / Pong connectivity checks
+    match /users/{userId}/pings/{pingId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
